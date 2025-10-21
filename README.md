@@ -25,13 +25,13 @@ EAGLE3 is a speculative decoding method that uses a lightweight draft model to p
 from eagle3_inference import Eagle3Inferencer, load_draft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-# 1. Load target model
+# 1. Load target model (HuggingFace model or local path)
 target_model = AutoModelForCausalLM.from_pretrained("Qwen/Qwen2.5-3B-Instruct")
 tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen2.5-3B-Instruct")
 
-# 2. Load EAGLE3 draft model
+# 2. Load EAGLE3 draft model (path to your trained draft model)
 draft_model = load_draft_model(
-    draft_model_path="path/to/eagle3/draft",
+    draft_model_path="/path/to/your/eagle3/draft/model",
     target_model=target_model
 )
 

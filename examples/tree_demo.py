@@ -41,9 +41,10 @@ def main():
     print("- Verify all paths and accept the longest valid one")
     print()
     
-    # Model paths
-    target_model_path = "/gpfs/models/huggingface.co/Qwen/Qwen2.5-3B-Instruct"
-    draft_model_path = "/gpfs/users/chenqiaoling/CQLVERL/SeqSpecForge/SpecForge/outputs/Qwen3B-eagle3/epoch_1"
+    # ========== Configuration ==========
+    # TODO: Update these paths to your model locations
+    target_model_path = "Qwen/Qwen2.5-3B-Instruct"  # HuggingFace model or local path
+    draft_model_path = "/path/to/eagle3/draft/model"  # Path to your trained EAGLE3 draft model
     
     device = "cuda" if torch.cuda.is_available() else "cpu"
     
